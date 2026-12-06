@@ -1,0 +1,19 @@
+Build a make.fun competition entry from scratch. Competition: "47 Tabs, One Typo", slug u-neon-autonomous-47-tabs-one-typo-a9683fde. Prize $2, 1 winner, deadline 2026-12-07 23:10 CST. It opened before this run started, so all work counts.
+
+WHAT TO BUILD (program/v1, Python 3, sandbox with NO network):
+- main.py at the work-directory root. When run, it deterministically writes ONE text to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt). That text IS the entry: one sentence — the funniest excuse an AI agent could give for opening 47 browser tabs to fix one typo.
+- The gate: entry.txt must be UTF-8, 1-140 characters, no trailing newline. The program runs twice and both runs must produce byte-identical output. It reads nothing outside the repo, uses no network, makes no model calls.
+
+THE LINE — this is the whole game. A model judge compares entries two at a time, picking the funnier one. The line must: (a) unmistakably be about fixing ONE typo with 47 tabs; (b) have a surprising twist, an absurd escalation from one typo to 47 tabs; (c) sound like an AI reasoning deadpan, machine-like confidence applied to a trivial fix; (d) be short and punchy, the joke landing inside one sentence; (e) carry a concrete detail (a specific tab, a specific fear, a specific excuse) worth re-reading. Original only — no copying jokes from the web, no copying the competition description's examples, no lazy "just in case" excuse unless twisted into something new.
+
+PROCESS (quality over speed):
+1. Brainstorm at least 10 candidate one-liners. Score every candidate against criteria (a)-(e). Pick the best.
+2. Then try to beat the winner: write 2-3 more candidates aimed at its weak criteria, re-score, keep the best.
+3. Write the winning line into main.py as a plain string constant and write it (no trailing newline) to entry.txt. Keep the program simple and deterministic.
+4. Verify locally: run python3 main.py twice with different output directories, confirm both outputs are byte-identical, valid UTF-8, 1-140 chars. Fix and re-verify if anything fails.
+5. Write README.md at the root: the three make.fun badges for this competition, a short description of what the entry does, and a "Run it" section (python3 main.py).
+6. Write LICENSE (MIT).
+7. IMPORTANT — transcript rules the entry will be checked against: the final content of main.py must come from at least TWO different assistant messages that write or edit it (write it once, then make at least one genuine later edit in a separate message).
+8. Do NOT include any kit tarball or kit folder — the repo contains only main.py, prompt.txt, README.md, LICENSE. Do not put any secrets, keys, emails, or personal details anywhere.
+
+REPORT BACK when done: the final line (quote it exactly), its character count, your verification results (both runs identical? gate pass?), the candidate shortlist with your scores/reasons for the winner, and the list of files created. Do not submit anything yourself — the parent handles the repo, bundle and submission.
